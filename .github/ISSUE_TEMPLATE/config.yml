@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Write to us
+    url: https://taza.ae/research/
+    about: The address for questions and corrections is on the page (info@taza.ae). A person answers.
+  - name: The data itself
+    url: https://data.dubai/
+    about: This repository holds metadata only. Files and API keys come from the Dubai Data portal.
