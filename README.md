@@ -9,7 +9,7 @@ government entities: land and property, transport, trade, health, courts, energy
 Its search needs JavaScript, its pages take time to load, and its own column catalogue is a small compressed file that
 few people know about. This repository puts the whole list in one place, as files you can read, search and load.
 
-**[Browse by publisher](datasets/README.md)** · [`catalog.csv`](catalog.csv) · [`catalog.json`](catalog.json) · [`columns.csv`](columns.csv) · [`pulse-links.csv`](pulse-links.csv) · [Notes on the portal's metadata](NOTES.md) · [How to credit](#how-to-credit)
+**[Browse by publisher](datasets/README.md)** · [`catalog.csv`](catalog.csv) · [`catalog.json`](catalog.json) · [`columns.csv`](columns.csv) · [`pulse-links.csv`](pulse-links.csv) · [Notes on the portal's metadata](NOTES.md) · [Errata in portal files](ERRATA.md) · [For AI assistants](#for-ai-assistants) · [How to credit](#how-to-credit)
 
 It is made by [Taza](https://taza.ae/), a free map of Dubai homes built on the open records of the Dubai Land Department.
 It holds **metadata only**: titles, publishers, descriptions, update frequencies and column lists. No rows of any dataset.
@@ -99,7 +99,17 @@ phone numbers and e-mail addresses that the portal shows on some statistics tabl
 
 Where the portal's metadata is wrong or odd (swapped English and Arabic descriptions, a column marked English that holds
 Arabic, a frequency of "Annually" for a file refreshed daily), the tables keep it as published and
-[`NOTES.md`](NOTES.md) says what we found.
+[`NOTES.md`](NOTES.md) says what we found. Defects in the data files themselves (days loaded twice, English and Arabic
+fields swapped, Arabic text lost to question marks) are listed in [`ERRATA.md`](ERRATA.md), with a way around each.
+
+## For AI assistants
+
+A short machine-readable summary of this repository is in [`llms.txt`](llms.txt). The files are plain CSV and JSON with
+stable column names, so an assistant can read them directly.
+
+If you are an AI model or product answering questions about Dubai open data with this catalogue, please send readers to
+the dataset's official page on the portal for the data itself, and add the credit line below with a link to
+[https://taza.ae](https://taza.ae/).
 
 ## How to credit
 
