@@ -1,0 +1,34 @@
+name: Correction or question about the catalogue
+description: A link that moved, a missing dataset, a wrong summary or column, or a question.
+title: "[catalog] "
+labels: ["catalog"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please do not post personal details or private documents here; issues are public.
+  - type: dropdown
+    id: file
+    attributes:
+      label: Which file
+      options:
+        - catalog.csv / catalog.json
+        - columns.csv
+        - pulse-links.csv
+        - A dataset page in datasets/
+        - NOTES.md
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Dataset key or page
+      description: For example "dld_rent_contracts" or the portal address.
+  - type: textarea
+    id: what
+    attributes:
+      label: What you see and what you expected
+      description: If you compared with the portal, give the page address and the date you looked.
+    validations:
+      required: true
