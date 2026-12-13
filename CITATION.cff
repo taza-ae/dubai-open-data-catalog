@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-open-data-catalog, CC BY 4.0. Please link to https://taza.ae and name the Dubai Data portal as the source of the metadata."
+type: dataset
+title: "Dubai open data catalogue"
+abstract: >-
+  A catalogue of the open datasets and statistics tables of the Dubai Data portal (data.dubai): publisher, title in
+  English and Arabic, a one-line summary, theme, update frequency, format, official page and API address of each, the
+  columns of the datasets covered by the portal's own data catalogue, and a map of old Dubai Pulse addresses to the new
+  pages. Metadata only; no rows of any dataset.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-13"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-open-data-catalog"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - open data
+  - data catalogue
+  - metadata
+  - Dubai Data portal
+  - Dubai Pulse
+  - UAE
