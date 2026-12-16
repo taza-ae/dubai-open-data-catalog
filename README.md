@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/research/"><img src="img/cover.png" alt="Dubai open data catalogue: every open dataset of the Dubai Data portal, who publishes it, what it holds and its columns. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/research/"><img src="img/cover.png" alt="Dubai open data catalogue: the datasets of the Dubai Data portal, who publishes each, what is in it and where it moved. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai open data catalogue
@@ -11,8 +11,9 @@ few people know about. This repository puts the whole list in one place, as file
 
 **[Browse by publisher](datasets/README.md)** · [`catalog.csv`](catalog.csv) · [`catalog.json`](catalog.json) · [`columns.csv`](columns.csv) · [`pulse-links.csv`](pulse-links.csv) · [Notes on the portal's metadata](NOTES.md) · [Errata in portal files](ERRATA.md) · [For AI assistants](#for-ai-assistants) · [How to credit](#how-to-credit)
 
-It is made by [Taza](https://taza.ae/), a free map of Dubai homes built on the open records of the Dubai Land Department.
-It holds **metadata only**: titles, publishers, descriptions, update frequencies and column lists. No rows of any dataset.
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city.
+This catalogue holds **metadata only**: titles, publishers, descriptions, update frequencies and column lists. No rows of any dataset.
 For the data itself, follow the link to the dataset's official page.
 
 ## What is in it
@@ -83,6 +84,27 @@ their new pages: 437 kept the same key, 51 changed it (most `smartdubai_` keys b
 Statistics Center's `dsc_` tables moved under `stats_`), and 68 addresses have no unambiguous match on the portal today.
 The old API host `api.dubaipulse.gov.ae` is replaced by `apis.data.dubai` with the same path.
 
+## FAQ
+
+**How many open datasets does Dubai publish?**
+
+The Dubai Data portal lists **645** in the current edition: 387 datasets (registers, records, lists, map layers) and
+258 statistics tables.
+
+**What happened to Dubai Pulse?**
+
+Its datasets moved to [data.dubai](https://data.dubai/) and the old `dubaipulse.gov.ae` addresses changed.
+[`pulse-links.csv`](pulse-links.csv) gives the new page for 556 old ones.
+
+**Which Dubai datasets are about rent or property?**
+
+Search `title_en` in [`catalog.csv`](catalog.csv), as in [Use it](#use-it). The property registers are explained
+column by column in the [field guide](https://github.com/taza-ae/dubai-open-property-data).
+
+**Does this repository hold the data?**
+
+No, only metadata. Each row links to the dataset's official page, where the files are.
+
 ## How it is made
 
 [`tools/build_catalog.py`](tools/build_catalog.py) (Python, standard library only) builds every file from three inputs:
@@ -147,18 +169,22 @@ The citation is in [`CITATION.cff`](CITATION.cff); GitHub's **Cite this reposito
 Details in [`LICENSE.md`](LICENSE.md) and [`NOTICE`](NOTICE). Digital Dubai and the publishing entities have not reviewed
 or endorsed this catalogue; their names are used only to state the source.
 
-## More from Taza
-
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): the property registers
-  of the Dubai Land Department, what their columns mean and twelve things to watch for.
-- [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): open tables by area and for the city.
-- [Taza research](https://taza.ae/research/): how we count from these registers.
-- [The map](https://taza.ae/): registered prices, rents and yields for each building in Dubai.
-
 ## Corrections
 
 If a link has moved, a dataset is missing or a summary is wrong,
 [open an issue](https://github.com/taza-ae/dubai-open-data-catalog/issues/new/choose) or write to info@taza.ae.
 
-About Taza: [taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for
-each building, from official records.
+## More open data from Taza
+
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
+  registers are, what their columns mean and what to watch for
+- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land Department
+  files in English and Arabic, with a schema for each file
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year by
+  year
+- [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
+  with its dates, monthly trips per station
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [the sources of the map](https://taza.ae/data-sources/) ·
+[how we count](https://taza.ae/research/).

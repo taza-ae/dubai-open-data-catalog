@@ -2,6 +2,11 @@
 
 Each edition is a fresh read of the portal. A correction is listed here with its date and what it changed.
 
+## Unreleased
+
+- README: short FAQ and links to the rest of Taza's open data. The catalogue files are unchanged.
+- New cover and share picture.
+
 ## 1.1.0, published 14 December 2026
 
 - Added `ERRATA.md`: known defects in portal data files (metro and tram trip files, Dubai Land Department registers), each with the file edition read, an example and a way around it.

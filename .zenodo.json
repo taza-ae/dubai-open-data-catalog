@@ -1,7 +1,7 @@
 {
   "title": "Dubai open data catalogue: every open dataset of the Dubai Data portal, with its columns",
   "upload_type": "dataset",
-  "description": "<p>A catalogue of the open datasets and statistics tables of the Dubai Data portal (https://data.dubai/): publisher, title in English and Arabic, a one-line summary, theme, update frequency, format, official page and API address of each; the columns of the datasets covered by the portal's own data catalogue; and a map of old Dubai Pulse addresses to the new pages. Metadata only; no rows of any dataset.</p><p>Made by Taza (https://taza.ae). Credit: Source: Taza (https://taza.ae), dubai-open-data-catalog, CC BY 4.0. The portal's metadata stays under its Open Data Licence. Digital Dubai and the issuing entities have not reviewed or endorsed this catalogue.</p>",
+  "description": "<p>A catalogue of the open datasets and statistics tables of the Dubai Data portal (https://data.dubai/): publisher, title in English and Arabic, a one-line summary, theme, update frequency, format, official page and API address of each; the columns of the datasets covered by the portal's own data catalogue; and a map of old Dubai Pulse addresses to the new pages. Metadata only; no rows of any dataset.</p><p>Made by Taza (https://taza.ae). Credit: Source: Taza (https://taza.ae), dubai-open-data-catalog, CC BY 4.0. The portal's metadata stays under its Open Data Licence. Digital Dubai and the issuing entities have not reviewed or endorsed this catalogue.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "creators": [
     {
       "name": "Taza"
@@ -24,6 +24,11 @@
     {
       "identifier": "https://github.com/taza-ae/dubai-open-property-data",
       "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
       "resource_type": "other"
     }
   ]
