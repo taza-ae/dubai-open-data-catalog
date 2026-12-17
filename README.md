@@ -4,6 +4,8 @@
 
 # Dubai open data catalogue
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319139.svg)](https://doi.org/10.5281/zenodo.25319139)
+
 The Dubai Data portal (https://data.dubai/) publishes several hundred open datasets and statistics tables from thirty
 government entities: land and property, transport, trade, health, courts, energy, tourism, population and more.
 Its search needs JavaScript, its pages take time to load, and its own column catalogue is a small compressed file that
@@ -15,6 +17,8 @@ few people know about. This repository puts the whole list in one place, as file
 about the city.
 This catalogue holds **metadata only**: titles, publishers, descriptions, update frequencies and column lists. No rows of any dataset.
 For the data itself, follow the link to the dataset's official page.
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319139)
 
 ## What is in it
 
@@ -152,6 +156,7 @@ The citation is in [`CITATION.cff`](CITATION.cff); GitHub's **Cite this reposito
   title        = {Dubai open data catalogue},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-open-data-catalog}},
+  doi          = {10.5281/zenodo.25319139},
   note         = {Source: Taza (https://taza.ae), dubai-open-data-catalog, CC BY 4.0. Metadata: Dubai Data portal}
 }
 ```
