@@ -176,15 +176,15 @@ If a link has moved, a dataset is missing or a summary is wrong,
 
 ## More open data from Taza
 
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
-  registers are, what their columns mean and what to watch for
-- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land Department
-  files in English and Arabic, with a schema for each file
-- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year by
-  year
-- [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
-  with its dates, monthly trips per station
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the
+  official registers are, what their columns mean and what to watch for
+- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
+  Department files in English and Arabic, with a schema for each file
+- [Dubai's official price and rent indices](https://github.com/taza-ae/dubai-official-indices): the published home
+  price and rent indices in one tidy table
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
+  by year
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [the sources of the map](https://taza.ae/data-sources/) ·
 [how we count](https://taza.ae/research/).
