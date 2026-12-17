@@ -2,8 +2,9 @@
 
 Each edition is a fresh read of the portal. A correction is listed here with its date and what it changed.
 
-## Unreleased
+## 1.1.1, published 17 December 2026
 
+- First release archived on Zenodo, with a DOI. No change in the data.
 - README: short FAQ and links to the rest of Taza's open data. The catalogue files are unchanged.
 - New cover and share picture.
 
