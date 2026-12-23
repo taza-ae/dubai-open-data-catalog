@@ -71,8 +71,9 @@ columns[columns["column"].str.contains("area|community", case=False)][["key", "c
 ```
 
 The `key` (for example `dld_rent_contracts`) is the name the portal uses in its API address, and it joins
-`catalog.csv`, `columns.csv` and `pulse-links.csv`. `portal_id` is the number in the official page address
-`https://data.dubai/en/l/<portal_id>`.
+`catalog.csv` and `columns.csv`. `portal_id` is the number in the official page address
+`https://data.dubai/en/l/<portal_id>`. `pulse-links.csv` has the old Dubai Pulse key as `old_key`, which is not always
+the key of today, and joins `catalog.csv` on `portal_id`.
 
 Dataset pages on the portal can be read without signing in. The portal asks you to sign in (UAE PASS) to download files,
 and gives API keys to registered users; the API addresses listed here answer only with such a key.
