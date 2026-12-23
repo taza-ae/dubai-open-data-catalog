@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/research/"><img src="img/cover.png" alt="Dubai open data catalogue: the datasets of the Dubai Data portal, who publishes each, what is in it and where it moved. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-catalog&utm_content=readme-cover"><img src="img/cover.png" alt="Dubai open data catalogue: the datasets of the Dubai Data portal, who publishes each, what is in it and where it moved. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai open data catalogue
@@ -13,7 +13,7 @@ few people know about. This repository puts the whole list in one place, as file
 
 **[Browse by publisher](datasets/README.md)** · [`catalog.csv`](catalog.csv) · [`catalog.json`](catalog.json) · [`columns.csv`](columns.csv) · [`pulse-links.csv`](pulse-links.csv) · [Notes on the portal's metadata](NOTES.md) · [Errata in portal files](ERRATA.md) · [For AI assistants](#for-ai-assistants) · [How to credit](#how-to-credit)
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-catalog&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city.
 This catalogue holds **metadata only**: titles, publishers, descriptions, update frequencies and column lists. No rows of any dataset.
 For the data itself, follow the link to the dataset's official page.
@@ -189,7 +189,7 @@ If a link has moved, a dataset is missing or a summary is wrong,
   price and rent indices in one tidy table
 - [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
   by year
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-catalog&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On the map at taza.ae: [the sources of the map](https://taza.ae/data-sources/) ·
-[how we count](https://taza.ae/research/).
+On the map at taza.ae: [the sources of the map](https://taza.ae/data-sources/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-catalog&utm_content=readme) ·
+[how we count](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-open-data-catalog&utm_content=readme).
