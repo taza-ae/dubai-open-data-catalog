@@ -5,7 +5,7 @@ This repository holds three kinds of material under three licences.
 ## 1. Our text and tables: CC BY 4.0
 
 The one-line summaries (`summary` in `catalog.csv` and `catalog.json`), the normalised `update_frequency`, the map of old
-Dubai Pulse addresses (`pulse-links.csv`), `NOTES.md`, this README and the dataset pages as written are the work of Taza
+Dubai Pulse addresses (`pulse-links.csv`), `NOTES.md`, `ERRATA.md`, `README.md` and the dataset pages as written are the work of Taza
 (https://taza.ae/) and are released under the **Creative Commons Attribution 4.0 International licence (CC BY 4.0)**:
 https://creativecommons.org/licenses/by/4.0/
 
