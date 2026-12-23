@@ -102,7 +102,7 @@ Its datasets moved to [data.dubai](https://data.dubai/) and the old `dubaipulse.
 
 **Which Dubai datasets are about rent or property?**
 
-Search `title_en` in [`catalog.csv`](catalog.csv), as in [Use it](#use-it). The property registers are explained
+Search `title` in [`catalog.csv`](catalog.csv), as in [Use it](#use-it). The property registers are explained
 column by column in the [field guide](https://github.com/taza-ae/dubai-open-property-data).
 
 **Does this repository hold the data?**
