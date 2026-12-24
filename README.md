@@ -6,10 +6,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319139.svg)](https://doi.org/10.5281/zenodo.25319139)
 
-The Dubai Data portal (https://data.dubai/) publishes several hundred open datasets and statistics tables from thirty
-government entities: land and property, transport, trade, health, courts, energy, tourism, population and more.
-Its search needs JavaScript, its pages take time to load, and its own column catalogue is a small compressed file that
-few people know about. This repository puts the whole list in one place, as files you can read, search and load.
+A list of all 645 open datasets and statistics tables of the Dubai Data portal (https://data.dubai/), for analysts,
+developers and journalists looking for Dubai government data. It covers thirty government entities: land and property,
+transport, trade, health, courts, energy, tourism, population and more. Each entry has its title in English and Arabic,
+the publisher, a one-line summary, how often it changes, its columns and a link to the official page. The list is in CSV
+and JSON files you can search and load, and in pages you can read.
 
 **[Browse by publisher](datasets/README.md)** · [`catalog.csv`](catalog.csv) · [`catalog.json`](catalog.json) · [`columns.csv`](columns.csv) · [`pulse-links.csv`](pulse-links.csv) · [Notes on the portal's metadata](NOTES.md) · [Errata in portal files](ERRATA.md) · [For AI assistants](#for-ai-assistants) · [How to credit](#how-to-credit)
 
@@ -17,6 +18,8 @@ few people know about. This repository puts the whole list in one place, as file
 about the city.
 This catalogue holds **metadata only**: titles, publishers, descriptions, update frequencies and column lists. No rows of any dataset.
 For the data itself, follow the link to the dataset's official page.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/how-often-dark.svg"><img src="img/how-often.svg" alt="Bar chart: 164 of the 645 open datasets of the Dubai Data portal are listed as refreshed daily or faster. Real time 55, hourly 28, daily 81, weekly 20, monthly 76, quarterly 84, yearly 247, when changed 47, other 7." width="640"></picture></p>
 
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319139)
 
