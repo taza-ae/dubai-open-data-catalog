@@ -12,4 +12,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 tools/check.py
+      - run: python3 tools/test_pulse_lookup.py
       - run: python3 tools/build_chart.py --check
