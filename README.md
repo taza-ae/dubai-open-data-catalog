@@ -91,6 +91,27 @@ their new pages: 437 kept the same key, 51 changed it (most `smartdubai_` keys b
 Statistics Center's `dsc_` tables moved under `stats_`), and 68 addresses have no unambiguous match on the portal today.
 The old API host `api.dubaipulse.gov.ae` is replaced by `apis.data.dubai` with the same path.
 
+### Check a reading list offline
+
+Have a paper or notebook that cites Dubai Pulse? From the repository root, try one link with Python 3.
+
+```sh
+python3 tools/pulse_lookup.py https://www.dubaipulse.gov.ae/data/dld-registration/dld_rent_contracts-open
+```
+
+The result points to [Rent Contracts](https://data.dubai/en/l/468586). For a collection of links, put one full
+URL per line in a UTF-8 text file and run the same tool with standard input.
+
+```sh
+python3 tools/pulse_lookup.py < reading-list.txt > results.csv
+```
+
+Keep the input file. The first column in the CSV refers to its original line numbers, including blank lines.
+The [lookup tool](tools/pulse_lookup.py) reads the local table without sending your list anywhere. It ignores
+query strings, fragments and trailing slashes. It matches the whole dataset path, so an unfamiliar path with
+a familiar name gets no suggested replacement. A blank new URL means the link needs manual review.
+Check the official page for current access, dates and terms before citing it.
+
 ## FAQ
 
 **How many open datasets does Dubai publish?**
